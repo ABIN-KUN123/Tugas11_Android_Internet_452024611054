@@ -1,9 +1,9 @@
 # Tugas 11 — Android Development: Connect to the Internet
 
 ## 1. Identitas
-- **Nama**: [Isi Nama Lengkap Anda]
-- **NIM**: [Isi NIM Anda]
-- **Kelas / Mata Kuliah**: [Isi sesuai kelas Anda]
+- **Nama**: Abinaya Azhar Probo Kusumo
+- **NIM**: 452024611054
+- **Kelas**: A1
 
 ## 2. Deskripsi Aplikasi
 Aplikasi **Mars Photos** ini menampilkan daftar foto permukaan planet Mars yang diambil
